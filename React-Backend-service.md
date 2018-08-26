@@ -7,14 +7,16 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 
 ## Available API endpoint (so far)
 
-### Public
+## Public
+### User
 - Method: `POST`,
 - URL: `/api/v1/public/user_authenticate`,
 - Body: `{
 	"email":"lorem.ipsum@gmail.com"
 }`
 
-### Secured
+## Secured
+### Posts
 #### Get all posts
 - Method: `GET`,
 - URL: `api/v1/secured/posts`
@@ -37,3 +39,17 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 - URL: `api/v1/secured/delete_post/:id`,
 - Body: `empty`
 
+
+
+### User
+#### Get user details
+- Method: `GET`,
+- URL: `api/v1/secured/user/:id`
+- Body: `empty`
+#### Update user details
+- Method: `PATCH`,
+- URL: `api/v1/secured/user/:id`,
+- Body: `{
+	"firstName":"John",
+	"lastName": "Doe"
+}`
