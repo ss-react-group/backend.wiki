@@ -7,6 +7,15 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 
 ## Available API endpoint (so far)
 
+## Only for POSTMAN (or any kind of REST managers)
+
+### Assets Type
+- Method: `POST`,
+- URL: `/postman/asset_type/new`,
+- BODY: `{
+	"type":"avatar-image"
+}`
+
 ## Public
 ### User
 - Method: `POST`,
@@ -53,3 +62,19 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 	"firstName":"John",
 	"lastName": "Doe"
 }`
+
+
+### Asset
+#### Upload asset
+- Method: `POST`,
+- URL: `api/v1/secured/file_upload/:typeId/:userId`,
+- Body: `formData`*
+- Params: 
+* *  `type of asset (avatar-image, background-image, etc.)`, 
+* * `user ID`
+
+
+## 
+*How to prepare file to send
+`const formData = new FormData()`
+`formData.append('file', file)`
