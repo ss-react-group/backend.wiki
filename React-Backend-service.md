@@ -67,7 +67,7 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 ### Asset
 #### Upload asset
 - Method: `POST`,
-- URL: `api/v1/secured/file_upload/:typeId/:userId`,
+- URL: `api/v1/secured/file_upload/:userId/:typeId`,
 - Body: `formData`*
 - Params: 
 * *  `type of asset (avatar-image, background-image, etc.)`, 
