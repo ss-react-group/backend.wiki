@@ -78,3 +78,9 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 *How to prepare file to send
 `const formData = new FormData()`
 `formData.append('file', file)`
+
+
+#### Get assets by type and userID
+- Method: `GET`,
+- URL: `api/v1/secured/assets/:userId/:typeId`,
+- Body: `empty`
