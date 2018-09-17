@@ -17,6 +17,7 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 }`
 
 ## Public
+
 ### User
 - Method: `POST`,
 - URL: `/api/v1/public/user_authenticate`,
@@ -25,11 +26,14 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 }`
 
 ## Secured
+
 ### Posts
+
 #### Get all posts
 - Method: `GET`,
 - URL: `api/v1/secured/posts`
 - Body: `empty`
+
 #### Add new post
 - Method: `POST`,
 - URL: `api/v1/secured/add_new_post`,
@@ -37,12 +41,14 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 	"authorId": 1,
 	"content": "Hello world"
 }`
+
 #### Update post
 - Method: `PATCH`,
 - URL: `api/v1/secured/update_post/:id`,
 - Body: `{
 	"content": "Hello everyone"
 }`
+
 #### Delete post
 - Method: `DELETE`,
 - URL: `api/v1/secured/delete_post/:id`,
@@ -51,10 +57,12 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 
 
 ### User
+
 #### Get user details
 - Method: `GET`,
 - URL: `api/v1/secured/user/:id`
 - Body: `empty`
+
 #### Update user details
 - Method: `PATCH`,
 - URL: `api/v1/secured/user/:id`,
@@ -63,8 +71,20 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 	"lastName": "Doe"
 }`
 
+### Comments
+
+#### Add new comment
+- Method: `POST`,
+- URL: `api/v1/secured/add_new_comment`
+- Body: `{
+        "postId": "1",
+        "authorId": "2",
+        "content"": "lorem ipsum"
+}`
+
 
 ### Asset
+
 #### Upload asset
 - Method: `POST`,
 - URL: `api/v1/secured/file_upload/:userId/:typeId`,
@@ -84,3 +104,5 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 - Method: `GET`,
 - URL: `api/v1/secured/assets/:userId/:typeId`,
 - Body: `empty`
+
+
