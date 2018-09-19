@@ -82,6 +82,10 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
         "content"": "lorem ipsum"
 }`
 
+#### Get comments by post id
+- Method: `GET`,
+- URL: `api/v1/secured/comment/:postId`
+
 
 ### Asset
 
