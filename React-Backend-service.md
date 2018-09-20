@@ -71,6 +71,31 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 	"lastName": "Doe"
 }`
 
+### Followers
+
+#### Get followers for user
+- Method: `GET`,
+- URL: `api/v1/secured/followers/:id`,
+
+#### Add new follower
+- Method: `POST`,
+- URL: `api/v1/secured/add_new_follower`,
+- Body: `{
+        "userId": 1,
+        "followerId: 3
+}`
+
+#### Remove follower
+- Method: `DELETE`,
+- URL: `api/v1/secured/remove_follower`,
+- Body: `{
+        "userId": 1,
+        "followerId: 3
+}`
+
+
+
+
 ### Comments
 
 #### Add new comment
@@ -81,6 +106,10 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
         "authorId": "2",
         "content"": "lorem ipsum"
 }`
+
+#### Remove comment
+- Method: `DELETE`,
+- URL: `api/v1/secured/delete_comment/:id
 
 #### Get comments by post id
 - Method: `GET`,
