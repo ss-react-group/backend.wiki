@@ -109,7 +109,7 @@ Backend service build with Node.JS, Express.js, MySQL and Sequelize ORM.
 
 #### Remove comment
 - Method: `DELETE`,
-- URL: `api/v1/secured/delete_comment/:id
+- URL: `api/v1/secured/delete_comment/:id`
 
 #### Get comments by post id
 - Method: `GET`,
